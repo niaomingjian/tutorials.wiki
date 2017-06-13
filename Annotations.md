@@ -22,3 +22,13 @@
 5. @JsonAutoDetect - override the default semantics of which properties are visible and which are not  
 
 # Polymorphic Type Handling???
+
+# General Annotations
+1. @JsonProperty - indicate the property name in JSON  
+2. @JsonFormat - specify a format when serializing Date/Time values  
+3. @JsonUnwrapped - define that a value should be **unwrapped/flattened** when serialized  
+4. @JsonView - indicate the View in which the property will be included for serialization/deserialization  
+5. @JsonManagedReference, @JsonBackReference - handle parent/child relationships and work around loops  
+6. @JsonIdentityInfo - indicate that Object Identity is to be used when serializing/deserializing values(to deal with infinite recursion type of problems)  
+7. @JsonFilter - specifies a filter to be used during serialization  
+
