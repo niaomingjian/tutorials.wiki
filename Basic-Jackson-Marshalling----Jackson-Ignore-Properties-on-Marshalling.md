@@ -1,0 +1,1 @@
+Ignore Properties on Marshalling
