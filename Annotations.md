@@ -1,3 +1,4 @@
+# Serialization
 1. @JsonAnyGetter - using a Map field as standard properties  
 2. @JsonGetter -  mark the specified method as a getter method  
 3. @JsonPropertyOrder - specify the order of properties on serialization  
@@ -6,3 +7,18 @@
 6. @JsonRootName - if wrapping is enabled – to specify the name of the root wrapper to be used  
 7. @JsonSerialize - indicate a custom serializer will be used to marshall the entity  
 
+# Deserialization
+1. @JsonCreator - tune the constructor/factory used in deserialization  
+2. @JacksonInject - indicate a property that will get its value from the injection and not from the JSON data  
+3. @JsonAnySetter - properties from JSON will simply be added to the map  
+4. @JsonSetter - used to mark the method as a setter method  
+5. @JsonDeserialize - indicate the use of a custom deserializer  
+
+# Property Inclusion
+1. @JsonIgnoreProperties - mark a property or a list of properties to be ignored at the class level  
+2. @JsonIgnore - mark a property to be ignored at the field level  
+3. @JsonIgnoreType - mark all properties of annotated type to be ignored  
+4. @JsonInclude - exclude properties with empty/null/default values  
+5. @JsonAutoDetect - override the default semantics of which properties are visible and which are not  
+
+# Polymorphic Type Handling
