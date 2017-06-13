@@ -1,3 +1,3 @@
-1  
-2  
-3
+# Basic Jackson Marshalling
+* A Guide to Jackson Annotations
+* Ignore Properties on Marshalling
