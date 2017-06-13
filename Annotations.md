@@ -32,3 +32,11 @@
 6. @JsonIdentityInfo - indicate that Object Identity is to be used when serializing/deserializing values(to deal with infinite recursion type of problems)  
 7. @JsonFilter - specifies a filter to be used during serialization  
 
+# Custom Annotation
+make use of the @JacksonAnnotationsInside annotation to create "combo-annotations".
+
+# MixIn Annotations
+
+# Disable Jackson Annotation
+MapperFeature.USE_ANNOTATIONS
+
