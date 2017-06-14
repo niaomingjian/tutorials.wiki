@@ -15,8 +15,8 @@
 5. @JsonDeserialize - indicate the use of a custom deserializer  
 
 # Property Inclusion
-1. @JsonIgnoreProperties - mark a property or a list of properties to be ignored at the class level  
-2. @JsonIgnore - mark a property to be ignored at the field level  
+1. @JsonIgnoreProperties - mark a property or a list of properties to be ignored at the **class level**  
+2. @JsonIgnore - mark a property to be ignored at the **field level**  
 3. @JsonIgnoreType - mark all properties of annotated type to be ignored  
 4. @JsonInclude - exclude properties with empty/null/default values  
 5. @JsonAutoDetect - override the default semantics of which properties are visible and which are not  
